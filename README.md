@@ -78,3 +78,7 @@ godot --path .
 ## Lizenzen
 
 Programmcode, Spieltexte sowie die selbst erzeugte Musik und die Klänge stehen unter der [MIT-Lizenz](LICENSE). Die 3D-Modelle und Animationen stammen von [KayKit](https://kaylousberg.com) (Kay Lousberg) und sind gemeinfrei (CC0). Einzelheiten in [LIZENZEN.md](LIZENZEN.md).
+
+## Weitere Projekte
+
+Pollenflug, Biowetter und Frost für deinen Ort als Webseite: [draussenwetter.de](https://draussenwetter.de/)
